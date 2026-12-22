@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.git/
+.env
+mlruns/
+*.pyc
+*.log
+notebooks/
+data/
+tests/
